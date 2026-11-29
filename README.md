@@ -1,6 +1,6 @@
-# Nextaway
+# Tilday
 
-Privacy policy and support pages for the Nextaway iPhone app.
+Privacy policy and support pages for the Tilday iPhone app.
 
 `tilday/` holds the Tilday home page, privacy policy and support page. They are the pages given to Google for
 the app's Gmail access review (home page and privacy policy URLs on the sign-in screen), so keep the "Gmail and
